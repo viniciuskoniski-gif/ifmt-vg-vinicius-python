@@ -8,13 +8,14 @@
 
 | Arquivo | O que tem |
 |---|---|
-| `contatos.py` | (escreva aqui) |
-| `main.py` | (escreva aqui) |
+| `contatos.py` | (é uma lista de contatos, normal, porem inteligente para um iniciante ) |
+| `main.py` | (bom aqui era pra ficar a lista) |
 
 ## O que ele faz
 
-(escreva aqui)
+(adiciona contato, lista elest, e pesquisa por eles)
 
 ## Limitação conhecida
 
-(escreva aqui)
+(nenhuma ate agora
+)
